@@ -1,0 +1,21 @@
+const { getMoviesService } = require("../services/moviesServices")
+
+function getMovies(req, res)  {
+
+// 1 recibe la informacion necesaria para gestionar la DATA
+
+// 2 se conecta con el servicio encargado de gestionar la DATA
+
+const basedeDatos = getMoviesService()
+
+// 3 responder a la solicitus de cliente
+
+    res.status(200).json({
+        massage: "todo ok en /",
+        data: basedeDatos
+    })
+}
+
+module.exports = {
+    getMovies
+}
