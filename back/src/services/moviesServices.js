@@ -44,8 +44,16 @@ function getMoviesService (){
 
 }
 
+function createMovieService (movie){
+    basedeDatos.push(movie)
+  }
+  
+
+
+
 module.exports = {
-    getMoviesService
+    getMoviesService,
+    createMovieService
 }
 
 

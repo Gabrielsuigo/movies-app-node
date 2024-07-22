@@ -1,9 +1,9 @@
 const { Router } = require("express")
-const { getMovies } = require("../controllers/moviesControllers")
+const { moviesRouter } = require("./moviesRouter")
 const router = Router()
 
 
-router.get("/movies", getMovies)
+router.use("/movies", moviesRouter)
 
 module.exports = {
     router

@@ -1,6 +1,6 @@
-const { getMoviesService } = require("../services/moviesServices")
+const { getMoviesService, createMovieService } = require("../services/moviesServices")
 
-function getMovies(req, res)  {
+function getMoviesControllers(req, res)  {
 
 // 1 recibe la informacion necesaria para gestionar la DATA
 
@@ -16,6 +16,22 @@ const basedeDatos = getMoviesService()
     })
 }
 
+function postMovieController (req, res){
+
+    //1 recibe la informacion de la pelicula
+    // const { title, year, director, duration, genre, rate, description, poster } = req.body
+
+    //2 conectar con el servicio q gestiona la informacion ( crea la pelicula )
+    createMovieService(req.body)
+
+    res.status(201).json({
+        massage: "se creo la nueva pelicula con exito",
+        data: req.body
+    })
+}
+
+
 module.exports = {
-    getMovies
+    getMoviesControllers,
+    postMovieController
 }
