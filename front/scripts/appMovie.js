@@ -16,7 +16,6 @@ const genreCheckboxes = document.querySelectorAll('input[name="genre"]:checked')
 
    if (!title || !director || !year || !duration || !poster || !rate || genre.length === 0) {
     alert("Por favor, complete todos los campos antes de enviar.");
-    // return " terminar la ejecucion" // Terminar la ejecución si hay errores
 }
 
    const objMovie = {
@@ -37,7 +36,7 @@ const genreCheckboxes = document.querySelectorAll('input[name="genre"]:checked')
     }
 }
 window.clearForm = async () => {
-    // Limpiar todos los campos de entrada
+
     document.querySelector("#title").value = '';
     document.querySelector("#director").value = '';
     document.querySelector("#year").value = '';
@@ -45,7 +44,6 @@ window.clearForm = async () => {
     document.querySelector("#poster").value = '';
     document.querySelector("#rate").value = '';
 
-    // Desmarcar todos los checkboxes de género
     const genreCheckboxes = document.querySelectorAll('input[name="genre"]');
     genreCheckboxes.forEach((checkbox) => {
         checkbox.checked = false;
