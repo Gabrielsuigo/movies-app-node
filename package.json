@@ -1,0 +1,23 @@
+{
+  "dependencies": {
+    "webpack": "^5.92.1"
+  },
+  "name": "c",
+  "version": "1.0.0",
+  "main": "index.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pi-rym/PM2-Gabrielsuigo.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/pi-rym/PM2-Gabrielsuigo/issues"
+  },
+  "homepage": "https://github.com/pi-rym/PM2-Gabrielsuigo#readme",
+  "description": ""
+}
