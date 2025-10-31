@@ -6,8 +6,11 @@ const morgan = require("morgan")
 const app = express()
 
 app.use(express.json())
-app.use(cors())
-app.use(morgan("dev"))
+app.use(cors({
+  origin: "http://localhost:5173", // tu frontend
+  methods: ["GET", "POST", "PUT", "DELETE"],
+  credentials: true
+}));app.use(morgan("dev"))
 app.use(router)
 
 module.exports = {

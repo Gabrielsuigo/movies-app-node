@@ -1,13 +1,13 @@
 {
-  "dependencies": {
-    "webpack": "^5.92.1"
-  },
   "name": "c",
   "version": "1.0.0",
-  "main": "index.js",
-  "devDependencies": {},
+  "private": true,
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "concurrently \"npm run dev --prefix back\" \"npm start --prefix front\"",
+    "start": "npm start --prefix back"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
   },
   "repository": {
     "type": "git",
@@ -18,6 +18,5 @@
   "bugs": {
     "url": "https://github.com/pi-rym/PM2-Gabrielsuigo/issues"
   },
-  "homepage": "https://github.com/pi-rym/PM2-Gabrielsuigo#readme",
-  "description": ""
+  "homepage": "https://github.com/pi-rym/PM2-Gabrielsuigo#readme"
 }
